@@ -10,3 +10,5 @@
 `bower install`  
 * Run the app     
 `gulp` 
+* app runs at      
+[http://localhost:3000/](http://localhost:3000/) 
